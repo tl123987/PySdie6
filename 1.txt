@@ -1,0 +1,8 @@
+pyinstaller monitor3.py ^
+  -F -w ^
+  --name=my_app ^
+  --hidden-import PySide6.QtCore ^
+  --hidden-import PySide6.QtGui ^
+  --hidden-import PySide6.QtWidgets ^
+  --add-data "D:\mincode\envs\py10\Lib\site-packages\PySide6\plugins;PySide6\plugins" ^
+  --add-data "D:\mincode\envs\py10\Lib\site-packages\PySide6\translations;PySide6\translations"
